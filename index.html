@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Extreme Snake AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-container">
+    <header>
+      <h1>EXTREME SNAKE</h1>
+      <p>AI AUTONOMOUS CHALLENGE</p>
+    </header>
+
+    <section class="stats">
+      <div>LEVEL <strong>9</strong></div>
+      <div>MAZE <strong>5</strong></div>
+      <div>SCORE <strong id="score">0</strong></div>
+      <div>BEST <strong id="best">0</strong></div>
+    </section>
+
+    <canvas id="game" width="750" height="510"></canvas>
+
+    <section class="controls">
+      <button id="start">START AI</button>
+      <button id="pause">PAUSE</button>
+      <button id="restart">RESTART</button>
+    </section>
+
+    <p id="status">AI READY — WAITING TO START</p>
+    <p class="note">AUTONOMOUS MODE · LEVEL 9 · MAZE 5</p>
+  </main>
+
+  <script src="game.js"></script>
+  <script src="ai.js"></script>
+</body>
+</html>
